@@ -1,0 +1,7 @@
+{
+  "name": "AI Poster Pro - Canva Style",
+  "description": "Une application de création d'affiches publicitaires hyper-réalistes utilisant l'IA Gemini pour la gomme magique, le remplacement d'arrière-plan et l'ajout d'éléments graphiques.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
